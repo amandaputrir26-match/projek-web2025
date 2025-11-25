@@ -4,7 +4,7 @@
 <div class="content-wrapper">
   <div class="content-header">
     <div class="container-fluid">
-      <h1 class="m-0">SELAMAT DATANG PUTRI IKA DELAKAMIN</h1>
+      <h1 class="m-0">SELAMAT DATANG Manlovaa</h1>
     </div>
   </div>
 
